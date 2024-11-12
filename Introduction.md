@@ -1,4 +1,0 @@
-# Try your luck at the Well Of Fate!
-Great fortune or hardship are only a coins toss away in this risk centric card game.
-
-This Github Wiki / Repo serves as the development log as the Well Of Fate is fleshed out as a playable card game.
