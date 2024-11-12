@@ -8,7 +8,7 @@
 
 
 # Initial Card Ideas
-* Three types of cards will be present from the Well
+Three types of cards will be present from the Well
 
 ### Standard
 These cards activate when drawn by the player, they're the most abundant and the most simple
