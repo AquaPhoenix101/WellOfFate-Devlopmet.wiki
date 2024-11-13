@@ -26,5 +26,5 @@ These cards have effects that effect ALL players and have a condition that must 
 # Machinations Mock-Up
 * This is a simulation for a single player with a 2nd player for the sake of a resource pool to pull from
 * Although the Event and Held cards cannot be directly simulated within Machinations, this simulation still allows for the frequency of Held and Event cards to be tested against the standard cards
-![image](https://github.com/user-attachments/assets/6bfdf9b7-1498-4342-a057-bd872d0a277c)
+![image](https://github.com/user-attachments/assets/dde4c204-265b-4c32-b3db-92b60bf44db4)
 
