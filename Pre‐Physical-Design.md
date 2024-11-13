@@ -21,3 +21,4 @@ These cards have effects that effect ALL players and have a condition that must 
 
 
 ## First Draft Card Effects
+![image](https://github.com/user-attachments/assets/f933b6f8-ca32-45b4-aa89-7ff0d1b0a9e1)
