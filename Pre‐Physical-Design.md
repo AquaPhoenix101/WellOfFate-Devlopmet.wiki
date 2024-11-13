@@ -22,3 +22,9 @@ These cards have effects that effect ALL players and have a condition that must 
 
 ## First Draft Card Effects
 ![image](https://github.com/user-attachments/assets/f933b6f8-ca32-45b4-aa89-7ff0d1b0a9e1)
+
+# Machinations Mock-Up
+* This is a simulation for a single player with a 2nd player for the sake of a resource pool to pull from
+* Although the Event and Held cards cannot be directly simulated within Machinations, this simulation still allows for the frequency of Held and Event cards to be tested against the standard cards
+![image](https://github.com/user-attachments/assets/6bfdf9b7-1498-4342-a057-bd872d0a277c)
+
