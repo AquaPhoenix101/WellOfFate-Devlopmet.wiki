@@ -1,10 +1,14 @@
-# Core System
+# Core Design
 * Each player starts with 5 coins
 * On their turn, a player can choose to toss a coin into the well to draw a card or to pass their turn and save a coin
-  * This central interaction forces players to weigh their options - cards drawn can be positive or negative, making coins inherently valuable yet dangerous
-* Aside from one specific "Held" type card, players MUST toss a coin into the well to draw a card
 * Once a player runs out of coins, and doesn't gain more during their turn, they are removed from the game
 * Last player with coins remaining wins the game
+## Design Defense
+
+* Using the coins as both a measurement of health and as a currency, players are tasked with balancing their ambitions as well as weighing risk vs reward
+* Despite players being able to pass their turn, effectively prolonging the game, this does not save them from being eliminated
+  * Although player agency is important, players are not meant to feel in control of the Well Of Fate
+  * This discouragement of passivity is meant to embolden players to take risks when they otherwise might not
 
 
 # Card Archetypes
