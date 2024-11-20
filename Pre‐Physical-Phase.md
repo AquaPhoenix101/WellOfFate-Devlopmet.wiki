@@ -17,11 +17,11 @@
 ### Standard
 These cards activate when drawn by the player, they're the most abundant and the most simple
 
-### Held
-These cards stay with a player and can be used on their turn instead of spending a coin or passing their turn
-
 ### Event
 These cards have effects that effect ALL players and have a condition that must be met before they activate; once drawn they remain on the table until the condition has been met
+
+### Held
+These cards stay with a player and can be used on their turn instead of spending a coin or passing their turn
 
 
 ## First Draft Card Effects
